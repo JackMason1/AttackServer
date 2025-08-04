@@ -1,0 +1,13 @@
+# Ignore macOS system files
+.DS_Store
+
+# Ignore runtime files
+attacker_server.pid
+
+# Ignore sensitive information
+gemini_api_key.txt
+certs/cert.pem
+certs/key.pem
+
+# Ignore virtual environment
+ve/
